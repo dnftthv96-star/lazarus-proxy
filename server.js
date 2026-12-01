@@ -11,10 +11,10 @@ app.use(express.json());
 
 // ---------- ДОСТУПЫ ----------
 const BASE          = 'https://lazarus.4logist.com';
-const CLIENT_ID     = process.env.LOGIST_CLIENT_ID     || '47F0A9Bc0aaf460158EfaA8DD41bB94371E48383218F1E9dA11e7Ca0A17C89006eDFBefebe946A19';
-const CLIENT_SECRET = process.env.LOGIST_CLIENT_SECRET || '5654DE69A999550aFc0046E5598C1787663b8F4Eec237b200fB0E869C5b70fc701C205Fda4D5d987';
+const CLIENT_ID     = process.env.LOGIST_CLIENT_ID     || '87E1e516c718ab505aDcb4918Dc1CFdf3890aF2D9afE2026a2Db0Ca4972F52cB1C398C5Bf047Dd1E';
+const CLIENT_SECRET = process.env.LOGIST_CLIENT_SECRET || '5bEcDbfB99E43dd7E98fa2cBa58eDD813e9aC780075f726b040239905B949E6a6064CE581667B8CF';
 const USERNAME      = process.env.LOGIST_USERNAME      || 'Artjom_H';
-const PASSWORD      = process.env.LOGIST_PASSWORD      || 'LazarusAH2025';
+const PASSWORD      = process.env.LOGIST_PASSWORD      || 'gakgev-cusVof-6matgu';
 const DASH_PASSWORD = process.env.DASHBOARD_PASSWORD   || '5858';   // пароль на сайт
 
 // Google Таблицы (CSV). Видны только серверу.
